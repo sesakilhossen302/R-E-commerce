@@ -40,6 +40,8 @@ Several quick start options are available:
 - Checkout
 - Invoice
 - My Account (Change Password, Setting, Saved Card)
+
+- hl
 - Star Zone Page
 - Orders
 - Wishlist's
